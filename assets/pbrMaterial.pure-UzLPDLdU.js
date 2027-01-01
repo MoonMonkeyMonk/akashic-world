@@ -1,0 +1,1 @@
+export{n as PBRMaterial,r as RegisterPBRMaterial,i as RegisterPbrMaterial}from"./SpiritWorld-vba1xhoa.js";

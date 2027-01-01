@@ -1,0 +1,1 @@
+import{tt as e}from"./SpiritWorld-vba1xhoa.js";var t=class extends e{constructor(e,t){super(e,t,3)}};export{t};
